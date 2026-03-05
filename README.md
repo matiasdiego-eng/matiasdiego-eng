@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Matias 👋
 
-<!--
-**matiasdiego-eng/matiasdiego-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineer with 11+ years of experience in energy systems and renewable energy.
 
-Here are some ideas to get you started:
+Currently transitioning into:
+- Artificial Intelligence
+- Data Science
+- Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+⚡ Energy systems  
+🤖 Artificial Intelligence  
+📊 Data analysis  
+🚴 Cycling
+
+## Current goal
+Build AI and data projects applied to engineering and energy systems.
